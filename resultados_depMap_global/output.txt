@@ -1,0 +1,184 @@
+flags = {
+	'seed': 123,
+	'learning_rate': 0.001,
+	'epochs': 500,
+	'eva_epochs': 100,
+	'hidden1': 128,
+	'hidden2': 64,
+	'nn_size': 45,
+	'dropout': 0.3,
+	'Alpha': 0.5,
+	'Coe': 1.0,
+	'Beta': 2.0,
+	'early_stopping': 20,
+}
+
+TOTAL POSITIVOS: 35271
+TOTAL NEGATIVOS: 157575864
+
+Training in the 01 fold...
+
+First epoch:
+Epoch 0001
+train_loss=0.00099	main_loss=0.00018	supp_loss=0.00090	supp_coexpr=0.00018	supp_me=0.00019	supp_pathway=0.00018	supp_proteincomplex=0.00018	supp_ppi=0.00018	preds_loss=0.00018	time=21.19161
+
+Epoch 0050
+train_loss=0.00084	main_loss=0.00015	supp_loss=0.00085	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00017	supp_ppi=0.00018	preds_loss=0.00014	time=21.46672
+
+Epoch 0100
+train_loss=0.00081	main_loss=0.00014	supp_loss=0.00083	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00013	time=21.28336
+
+Epoch 0150
+train_loss=0.00079	main_loss=0.00013	supp_loss=0.00083	supp_coexpr=0.00016	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00012	time=21.42813
+
+Epoch 0200
+train_loss=0.00078	main_loss=0.00013	supp_loss=0.00082	supp_coexpr=0.00016	supp_me=0.00014	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00012	time=21.37741
+
+Epoch 0250
+train_loss=0.00077	main_loss=0.00013	supp_loss=0.00081	supp_coexpr=0.00016	supp_me=0.00014	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00017	preds_loss=0.00012	time=21.31746
+
+Epoch 0300
+train_loss=0.00076	main_loss=0.00013	supp_loss=0.00081	supp_coexpr=0.00016	supp_me=0.00014	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00017	preds_loss=0.00012	time=21.40643
+
+Best epoch:
+Epoch 0319
+train_loss=0.00076	main_loss=0.00013	supp_loss=0.00081	supp_coexpr=0.00016	supp_me=0.00014	supp_pathway=0.00018	supp_proteincomplex=0.00015	supp_ppi=0.00017	preds_loss=0.00011	Due to early_stopping
+
+Optimization Finished!
+Vista coexpr: peso medio = 0.2084
+Vista me: peso medio = 0.3059
+Vista pathway: peso medio = 0.1574
+Vista proteincomplex: peso medio = 0.1811
+Vista ppi: peso medio = 0.1472
+Fold 1 | ROC=0.8999 | AUPR=0.3678 | F1=0.4308 | Precision={10: np.float64(1.0), 50: np.float64(1.0), 100: np.float64(1.0), 150: np.float64(1.0), 7055: np.float64(0.38185683912119067)}
+
+
+Training in the 02 fold...
+
+First epoch:
+Epoch 0001
+train_loss=0.00099	main_loss=0.00018	supp_loss=0.00090	supp_coexpr=0.00018	supp_me=0.00018	supp_pathway=0.00018	supp_proteincomplex=0.00018	supp_ppi=0.00018	preds_loss=0.00018	time=20.99644
+
+Epoch 0050
+train_loss=0.00084	main_loss=0.00014	supp_loss=0.00085	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00017	supp_ppi=0.00018	preds_loss=0.00014	time=21.40405
+
+Epoch 0100
+train_loss=0.00081	main_loss=0.00013	supp_loss=0.00084	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00013	time=21.71266
+
+Epoch 0150
+train_loss=0.00079	main_loss=0.00013	supp_loss=0.00083	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00012	time=21.36323
+
+Epoch 0200
+train_loss=0.00078	main_loss=0.00013	supp_loss=0.00082	supp_coexpr=0.00017	supp_me=0.00014	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00012	time=21.47921
+
+Best epoch:
+Epoch 0215
+train_loss=0.00077	main_loss=0.00013	supp_loss=0.00082	supp_coexpr=0.00017	supp_me=0.00014	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00012	Due to early_stopping
+
+Optimization Finished!
+Vista coexpr: peso medio = 0.2158
+Vista me: peso medio = 0.2465
+Vista pathway: peso medio = 0.1616
+Vista proteincomplex: peso medio = 0.1944
+Vista ppi: peso medio = 0.1816
+Fold 2 | ROC=0.9148 | AUPR=0.3508 | F1=0.4175 | Precision={10: np.float64(0.8), 50: np.float64(0.96), 100: np.float64(0.97), 150: np.float64(0.98), 7054: np.float64(0.36163878650411113)}
+
+
+Training in the 03 fold...
+
+First epoch:
+Epoch 0001
+train_loss=0.00099	main_loss=0.00018	supp_loss=0.00091	supp_coexpr=0.00018	supp_me=0.00019	supp_pathway=0.00018	supp_proteincomplex=0.00018	supp_ppi=0.00018	preds_loss=0.00018	time=21.13322
+
+Epoch 0050
+train_loss=0.00083	main_loss=0.00014	supp_loss=0.00084	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00017	supp_ppi=0.00018	preds_loss=0.00013	time=21.55288
+
+Epoch 0100
+train_loss=0.00080	main_loss=0.00013	supp_loss=0.00084	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00013	time=21.73686
+
+Best epoch:
+Epoch 0117
+train_loss=0.00080	main_loss=0.00013	supp_loss=0.00083	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00013	Due to early_stopping
+
+Optimization Finished!
+Vista coexpr: peso medio = 0.2140
+Vista me: peso medio = 0.2103
+Vista pathway: peso medio = 0.1870
+Vista proteincomplex: peso medio = 0.2006
+Vista ppi: peso medio = 0.1881
+Fold 3 | ROC=0.9208 | AUPR=0.3137 | F1=0.3852 | Precision={10: np.float64(1.0), 50: np.float64(1.0), 100: np.float64(1.0), 150: np.float64(1.0), 7054: np.float64(0.3254890842075418)}
+
+
+Training in the 04 fold...
+
+First epoch:
+Epoch 0001
+train_loss=0.00099	main_loss=0.00018	supp_loss=0.00090	supp_coexpr=0.00018	supp_me=0.00018	supp_pathway=0.00018	supp_proteincomplex=0.00018	supp_ppi=0.00018	preds_loss=0.00018	time=21.12718
+
+Epoch 0050
+train_loss=0.00084	main_loss=0.00014	supp_loss=0.00085	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00017	supp_ppi=0.00018	preds_loss=0.00014	time=21.46984
+
+Epoch 0100
+train_loss=0.00081	main_loss=0.00014	supp_loss=0.00084	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00017	supp_ppi=0.00018	preds_loss=0.00013	time=21.63684
+
+Epoch 0150
+train_loss=0.00080	main_loss=0.00013	supp_loss=0.00083	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00012	time=21.95025
+
+Epoch 0200
+train_loss=0.00079	main_loss=0.00013	supp_loss=0.00083	supp_coexpr=0.00016	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00012	time=21.95358
+
+Epoch 0250
+train_loss=0.00078	main_loss=0.00013	supp_loss=0.00082	supp_coexpr=0.00016	supp_me=0.00014	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00017	preds_loss=0.00012	time=21.51100
+
+Best epoch:
+Epoch 0233
+train_loss=0.00078	main_loss=0.00013	supp_loss=0.00082	supp_coexpr=0.00016	supp_me=0.00014	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00012	Due to early_stopping
+
+Optimization Finished!
+Vista coexpr: peso medio = 0.2291
+Vista me: peso medio = 0.2492
+Vista pathway: peso medio = 0.1589
+Vista proteincomplex: peso medio = 0.1940
+Vista ppi: peso medio = 0.1688
+Fold 4 | ROC=0.9035 | AUPR=0.3373 | F1=0.4020 | Precision={10: np.float64(0.9), 50: np.float64(0.98), 100: np.float64(0.99), 150: np.float64(0.9866666666666667), 7054: np.float64(0.34647008789339384)}
+
+
+Training in the 05 fold...
+
+First epoch:
+Epoch 0001
+train_loss=0.00100	main_loss=0.00018	supp_loss=0.00091	supp_coexpr=0.00018	supp_me=0.00019	supp_pathway=0.00018	supp_proteincomplex=0.00018	supp_ppi=0.00018	preds_loss=0.00018	time=21.26796
+
+Epoch 0050
+train_loss=0.00084	main_loss=0.00014	supp_loss=0.00085	supp_coexpr=0.00017	supp_me=0.00016	supp_pathway=0.00018	supp_proteincomplex=0.00017	supp_ppi=0.00018	preds_loss=0.00014	time=21.66225
+
+Epoch 0100
+train_loss=0.00081	main_loss=0.00014	supp_loss=0.00084	supp_coexpr=0.00017	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00013	time=21.58777
+
+Epoch 0150
+train_loss=0.00080	main_loss=0.00013	supp_loss=0.00083	supp_coexpr=0.00016	supp_me=0.00015	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00013	time=21.47156
+
+Best epoch:
+Epoch 0143
+train_loss=0.00079	main_loss=0.00013	supp_loss=0.00082	supp_coexpr=0.00017	supp_me=0.00014	supp_pathway=0.00018	supp_proteincomplex=0.00016	supp_ppi=0.00018	preds_loss=0.00012	Due to early_stopping
+
+Optimization Finished!
+Vista coexpr: peso medio = 0.2185
+Vista me: peso medio = 0.2356
+Vista pathway: peso medio = 0.1731
+Vista proteincomplex: peso medio = 0.2080
+Vista ppi: peso medio = 0.1648
+Fold 5 | ROC=0.9092 | AUPR=0.3184 | F1=0.3860 | Precision={10: np.float64(1.0), 50: np.float64(1.0), 100: np.float64(1.0), 150: np.float64(1.0), 7054: np.float64(0.3305925715905869)}
+
+
+----------------------------------------------------------------------------------------------
+METRICS MEANs AND STDs:
+
+ROC mean:0.9096395375010488
+ROC std:0.00753286783988141
+
+AUPR mean:0.33760277124810967
+AUPR std:0.020121760779599113
+
+f1 mean:0.4043202880168648
+f1 std:0.017761127718993956

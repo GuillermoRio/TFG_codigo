@@ -1,0 +1,137 @@
+flags = {
+	'seed': 123,
+	'learning_rate': 0.001,
+	'epochs': 500,
+	'eva_epochs': 100,
+	'hidden1': 128,
+	'hidden2': 64,
+	'nn_size': 45,
+	'dropout': 0.3,
+	'Alpha': 0.5,
+	'Coe': 1.0,
+	'Beta': 2.0,
+	'early_stopping': 20,
+}
+
+Training in the 01 fold...
+
+First epoch:
+Epoch 0001
+train_loss=0.00741	main_loss=0.00130	supp_loss=0.00720	supp_coexpr=0.00170	supp_me=0.00126	supp_pathway=0.00136	supp_proteincomplex=0.00150	supp_ppi=0.00137	preds_loss=0.00125	time=0.07698
+
+Epoch 0050
+train_loss=0.00246	main_loss=0.00025	supp_loss=0.00367	supp_coexpr=0.00043	supp_me=0.00061	supp_pathway=0.00116	supp_proteincomplex=0.00046	supp_ppi=0.00101	preds_loss=0.00019	time=0.06169
+
+Epoch 0100
+train_loss=0.00222	main_loss=0.00036	supp_loss=0.00315	supp_coexpr=0.00033	supp_me=0.00035	supp_pathway=0.00108	supp_proteincomplex=0.00044	supp_ppi=0.00095	preds_loss=0.00014	time=0.05985
+
+Best epoch:
+Epoch 0122
+train_loss=0.00208	main_loss=0.00030	supp_loss=0.00304	supp_coexpr=0.00027	supp_me=0.00031	supp_pathway=0.00106	supp_proteincomplex=0.00036	supp_ppi=0.00104	preds_loss=0.00013	Due to early_stopping
+
+Optimization Finished!
+
+Fold 1 | ROC=1.0000 | AUPR=0.9654 | F1=0.9516 | Precision={10: np.float64(1.0), 50: np.float64(1.0), 100: np.float64(0.97), 150: np.float64(0.8066666666666666), 123: np.float64(0.943089430894309)}
+
+
+Training in the 02 fold...
+
+First epoch:
+Epoch 0001
+train_loss=0.00805	main_loss=0.00132	supp_loss=0.00796	supp_coexpr=0.00189	supp_me=0.00156	supp_pathway=0.00142	supp_proteincomplex=0.00174	supp_ppi=0.00135	preds_loss=0.00138	time=0.06219
+
+Epoch 0050
+train_loss=0.00247	main_loss=0.00029	supp_loss=0.00345	supp_coexpr=0.00038	supp_me=0.00045	supp_pathway=0.00113	supp_proteincomplex=0.00053	supp_ppi=0.00097	preds_loss=0.00023	time=0.05684
+
+Epoch 0100
+train_loss=0.00229	main_loss=0.00031	supp_loss=0.00333	supp_coexpr=0.00039	supp_me=0.00044	supp_pathway=0.00108	supp_proteincomplex=0.00047	supp_ppi=0.00095	preds_loss=0.00016	time=0.05768
+
+Epoch 0150
+train_loss=0.00219	main_loss=0.00042	supp_loss=0.00311	supp_coexpr=0.00039	supp_me=0.00032	supp_pathway=0.00105	supp_proteincomplex=0.00039	supp_ppi=0.00096	preds_loss=0.00011	time=0.05584
+
+Best epoch:
+Epoch 0139
+train_loss=0.00207	main_loss=0.00036	supp_loss=0.00295	supp_coexpr=0.00030	supp_me=0.00033	supp_pathway=0.00104	supp_proteincomplex=0.00036	supp_ppi=0.00092	preds_loss=0.00011	Due to early_stopping
+
+Optimization Finished!
+
+Fold 2 | ROC=1.0000 | AUPR=0.9746 | F1=0.9606 | Precision={10: np.float64(1.0), 50: np.float64(1.0), 100: np.float64(0.96), 150: np.float64(0.8133333333333334), 123: np.float64(0.943089430894309)}
+
+
+Training in the 03 fold...
+
+First epoch:
+Epoch 0001
+train_loss=0.00879	main_loss=0.00147	supp_loss=0.00832	supp_coexpr=0.00236	supp_me=0.00187	supp_pathway=0.00137	supp_proteincomplex=0.00137	supp_ppi=0.00135	preds_loss=0.00158	time=0.08502
+
+Epoch 0050
+train_loss=0.00246	main_loss=0.00029	supp_loss=0.00358	supp_coexpr=0.00046	supp_me=0.00048	supp_pathway=0.00117	supp_proteincomplex=0.00048	supp_ppi=0.00099	preds_loss=0.00019	time=0.06012
+
+Epoch 0100
+train_loss=0.00228	main_loss=0.00035	supp_loss=0.00333	supp_coexpr=0.00043	supp_me=0.00038	supp_pathway=0.00111	supp_proteincomplex=0.00046	supp_ppi=0.00096	preds_loss=0.00013	time=0.05651
+
+Best epoch:
+Epoch 0109
+train_loss=0.00211	main_loss=0.00030	supp_loss=0.00289	supp_coexpr=0.00029	supp_me=0.00030	supp_pathway=0.00105	supp_proteincomplex=0.00033	supp_ppi=0.00091	preds_loss=0.00018	Due to early_stopping
+
+Optimization Finished!
+
+Fold 3 | ROC=0.9996 | AUPR=0.9394 | F1=0.9512 | Precision={10: np.float64(1.0), 50: np.float64(1.0), 100: np.float64(0.95), 150: np.float64(0.78), 122: np.float64(0.9426229508196722)}
+
+
+Training in the 04 fold...
+
+First epoch:
+Epoch 0001
+train_loss=0.00826	main_loss=0.00153	supp_loss=0.00743	supp_coexpr=0.00138	supp_me=0.00149	supp_pathway=0.00142	supp_proteincomplex=0.00171	supp_ppi=0.00144	preds_loss=0.00151	time=0.06686
+
+Epoch 0050
+train_loss=0.00243	main_loss=0.00036	supp_loss=0.00350	supp_coexpr=0.00037	supp_me=0.00053	supp_pathway=0.00115	supp_proteincomplex=0.00048	supp_ppi=0.00097	preds_loss=0.00016	time=0.05652
+
+Epoch 0100
+train_loss=0.00227	main_loss=0.00032	supp_loss=0.00329	supp_coexpr=0.00033	supp_me=0.00038	supp_pathway=0.00115	supp_proteincomplex=0.00049	supp_ppi=0.00094	preds_loss=0.00015	time=0.05578
+
+Epoch 0150
+train_loss=0.00212	main_loss=0.00039	supp_loss=0.00298	supp_coexpr=0.00033	supp_me=0.00029	supp_pathway=0.00110	supp_proteincomplex=0.00036	supp_ppi=0.00090	preds_loss=0.00012	time=0.05483
+
+Epoch 0200
+train_loss=0.00208	main_loss=0.00026	supp_loss=0.00314	supp_coexpr=0.00036	supp_me=0.00032	supp_pathway=0.00108	supp_proteincomplex=0.00046	supp_ppi=0.00091	preds_loss=0.00012	time=0.06142
+
+Best epoch:
+Epoch 0196
+train_loss=0.00200	main_loss=0.00028	supp_loss=0.00286	supp_coexpr=0.00032	supp_me=0.00033	supp_pathway=0.00104	supp_proteincomplex=0.00031	supp_ppi=0.00085	preds_loss=0.00015	Due to early_stopping
+
+Optimization Finished!
+
+Fold 4 | ROC=0.9985 | AUPR=0.9744 | F1=0.9597 | Precision={10: np.float64(1.0), 50: np.float64(1.0), 100: np.float64(0.98), 150: np.float64(0.8), 122: np.float64(0.9426229508196722)}
+
+
+Training in the 05 fold...
+
+First epoch:
+Epoch 0001
+train_loss=0.00838	main_loss=0.00136	supp_loss=0.00819	supp_coexpr=0.00184	supp_me=0.00133	supp_pathway=0.00143	supp_proteincomplex=0.00218	supp_ppi=0.00141	preds_loss=0.00147	time=0.07235
+
+Epoch 0050
+train_loss=0.00244	main_loss=0.00023	supp_loss=0.00348	supp_coexpr=0.00046	supp_me=0.00037	supp_pathway=0.00111	supp_proteincomplex=0.00049	supp_ppi=0.00106	preds_loss=0.00023	time=0.05619
+
+Best epoch:
+Epoch 0052
+train_loss=0.00229	main_loss=0.00027	supp_loss=0.00342	supp_coexpr=0.00042	supp_me=0.00035	supp_pathway=0.00115	supp_proteincomplex=0.00050	supp_ppi=0.00100	preds_loss=0.00016	Due to early_stopping
+
+Optimization Finished!
+
+Fold 5 | ROC=0.9956 | AUPR=0.9181 | F1=0.9388 | Precision={10: np.float64(1.0), 50: np.float64(0.96), 100: np.float64(0.97), 150: np.float64(0.7666666666666667), 122: np.float64(0.9344262295081968)}
+
+
+----------------------------------------------------------------------------------------------
+METRICS MEANs AND STDs:
+
+ROC mean:0.9987351308519521
+ROC std:0.001648831658959695
+
+AUPR mean:0.9544013590669073
+AUPR std:0.022250179922136695
+
+F1 mean:0.9523830532479384
+F1 std:0.007852780341202103
